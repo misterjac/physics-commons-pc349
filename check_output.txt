@@ -1,0 +1,29 @@
+Python 3.12.14, NumPy 2.3.5
+
+$ python3 -I verify_sharp_heat.py
+Initial energy multiplicities 2, 1, 1. Its degenerate block splits into two sharp internal energies.
+Sharp law normalization 1.000000000000, work-marginal error 5.55e-17.
+Detailed forward/reverse Crooks error, all 16 endpoint pairs: 1.11e-16.
+Forward/reverse bivariate Fourier check at 8 points. Infinite-hold error 1.51e-15.
+Uniform finite holds on [0, 1e6], maximum characteristic-function error 9.11e-08.
+Zero-duration idle, nonzero heat probability: sharp 5.94e-17, noisy compressed effects 0.22850674.
+PASS
+
+$ python3 -I verify_protocol.py
+Global initial energy multiplicities [2, 1, 1]; endpoint commutator norms 1.585047, 1.583058
+Tag deviation from scalar on the rank-two initial sector 0.422410
+Tagged law 48 weights, minimum 0.00000220, TPM marginal error 2.78e-16
+Work-law total variation after unread initial sharp local measurement 0.22277389
+All 16 tagged Fourier comparisons passed, maximum absolute error 7.87e-16
+Matrix Jarzynski error 1.78e-15, inferred Zf/Zi 1.31647692
+Tagged mean heat into S -0.25999700
+Cyclic benchmark work probabilities (down, zero, up) 0.04712802, 0.50000000, 0.45287198
+Sharp internal-energy change / nonzero work 0.40823915; idle tag disagreement 0.25000000, idle sharp heat zero
+PASS
+
+$ python3 -I verify_records.py
+Simulated local measurement records 131072, NumPy RNG seed 3492026, u=0.35, v=0.45
+Estimated joint characteristic 0.52185532 +0.40716889i
+Analytic joint characteristic  0.53060247 +0.40498327i
+Absolute error 0.00901607, RMS error bound 0.01159802
+PASS
